@@ -31,13 +31,13 @@ import { calculateScore, getTotalCorrectCount, getTotalWrongCount } from './scor
 
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "THỰC TẾ",
-  authDomain: "THỰC TẾ",
-  projectId: "THỰC TẾ",
-  storageBucket: "THỰC TẾ",
-  messagingSenderId: "THỰC TẾ",
-  appId: "THỰC TẾ",
-  measurementId: "THỰC TẾ"
+  apiKey: "AIzaSyBAXU3dRGVNzXoDtBxe_zv4nEU0BSh05AA",
+  authDomain: "de-thi-toan.firebaseapp.com",
+  projectId: "de-thi-toan",
+  storageBucket: "de-thi-toan.firebasestorage.app",
+  messagingSenderId: "771000787358",
+  appId: "1:771000787358:web:7b7895a66eb7980041b68f",
+  measurementId: "G-KSGG62TGZ7"
 };
 
 // Initialize Firebase
